@@ -1,0 +1,5 @@
+.pt{max-width:900px;margin:0 auto}
+.pt-bar{display:flex;gap:8px;margin-bottom:12px}
+.pt table{width:100%;border-collapse:collapse}
+.pt td,.pt th{border-bottom:1px solid #ddd;padding:6px;text-align:left}
+.pt-pg{margin-top:12px;display:flex;gap:8px;align-items:center}

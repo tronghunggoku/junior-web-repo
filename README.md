@@ -15,6 +15,7 @@ Repository chứa tất cả các bài tập và dự án thực hành trong kh�
 | **05** | [`05-State Management`](./05-State%20Management) | Zustand store có persist + tách slice, Redux Toolkit slice hoàn chỉnh, lý do chọn công cụ & kiến trúc store theo module | ✅ Completed |
 | **06** | [`06-TanStack Query`](./06-TanStack%20Query) | Chuyển fetch thủ công sang `useQuery` + `staleTime`, danh sách lớn phân trang / infinite scroll, kiểm tra không còn request trùng | ✅ Completed |
 | **07** | [`07-nextjs-form-handling`](./07-nextjs-form-handling) | Next.js App Router: SSG/ISR/SSR theo trang, SEO metadata, next/image + next/font, Lighthouse; form đặt lịch nhiều bước RHF + Zod, 14 edge case | ✅ Completed |
+| **08** | [`08-coding-convention`](./08-coding-convention) | DEV-FE-014 Coding Convention: Prettier + ESLint (thứ tự import, kebab-case, format on save), format & đặt tên lại file cũ (14 → 0 cảnh báo), refactor component theo feature + UI tái sử dụng + comment đúng chỗ | ✅ Completed |
 
 
 ---
